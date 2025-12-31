@@ -5,9 +5,9 @@ Central configuration for all API keys, connection settings, and trading paramet
 """
 
 # =============================================================================
-# FINNHUB SETTINGS
+# ALPHA VANTAGE SETTINGS
 # =============================================================================
-FINNHUB_API_KEY = "d5a12bhr01qu56mvg6ggd5a12bhr01qu56mvg6h0"  # Get from https://finnhub.io/
+ALPHAVANTAGE_API_KEY = "N6V9JY6PO56ARM8J"  # Get from https://www.alphavantage.co/support/#api-key
 
 # =============================================================================
 # INTERACTIVE BROKERS SETTINGS
@@ -109,5 +109,5 @@ PAPER_TRADING = True            # Safety flag - set False only for live trading
 # =============================================================================
 # API RATE LIMITS
 # =============================================================================
-FINNHUB_RATE_LIMIT = 60         # Calls per minute (free tier)
-FINNHUB_RATE_WINDOW = 60        # Window in seconds
+ALPHAVANTAGE_RATE_LIMIT = 5     # Calls per minute (free tier: 5/min, 500/day)
+ALPHAVANTAGE_RATE_WINDOW = 60   # Window in seconds

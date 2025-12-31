@@ -32,7 +32,7 @@ from config import (
     CANDLE_HISTORY_DAYS
 )
 
-from finnhub_data import FinnhubDataProvider, CandleAggregator
+from alphavantage_data import AlphaVantageDataProvider, CandleAggregator
 from ib_executor import IBExecutor, Position
 from indicators import (
     add_all_indicators,
@@ -111,7 +111,7 @@ class TradingBot:
         self.strategy = strategy
 
         # Components
-        self.data_provider: Optional[FinnhubDataProvider] = None
+        self.data_provider: Optional[AlphaVantageDataProvider] = None
         self.executor: Optional[IBExecutor] = None
         self.candle_aggregator: Optional[CandleAggregator] = None
 
@@ -144,8 +144,8 @@ class TradingBot:
         print("Initializing trading bot components...")
 
         # Initialize data provider
-        print("  Connecting to Finnhub...")
-        self.data_provider = FinnhubDataProvider()
+        print("  Connecting to Alpha Vantage...")
+        self.data_provider = AlphaVantageDataProvider()
 
         # Initialize executor
         print("  Connecting to IB Gateway...")

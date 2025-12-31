@@ -197,7 +197,7 @@ def main():
     """)
 
     # Check API key
-    if FINNHUB_API_KEY == "YOUR_FINNHUB_API_KEY":
+    if FINNHUB_API_KEY == "d5a12bhr01qu56mvg6ggd5a12bhr01qu56mvg6h0":
         print("ERROR: Please set your Finnhub API key in config.py")
         print("Get your free API key at: https://finnhub.io/")
         return
